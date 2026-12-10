@@ -1,7 +1,8 @@
 name: Deploy to GitHub Pages
 
-# Publishes the whole repo (static site) to GitHub Pages on every push to main.
-# After the first run, set Settings > Pages > Source = GitHub Actions (one time).
+# Builds the OG images + share pages (zero-dependency Node script) and publishes
+# the whole repo as a static site. One-time setup:
+#   Settings > Pages > Build and deployment > Source: GitHub Actions
 
 on:
   push:
@@ -25,6 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Generate OG images and share pages
+        run: node tools/make-og.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
