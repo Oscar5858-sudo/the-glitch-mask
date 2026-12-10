@@ -14,6 +14,6 @@ const I18N={
   set(){this.apply();return Promise.resolve()},
   apply(){
     document.documentElement.lang='en';document.documentElement.dir='ltr';
-    document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=this.t(el.dataset.i18n));
+    document.querySelectorAll('[data-i18n]').forEach(el=>{const v=this.t(el.dataset.i18n);if(el.textContent!==v)el.textContent=v});
   }
 };
