@@ -1,0 +1,198 @@
+{
+  "meta.dir": "ltr",
+  "meta.name": "English",
+  "footer.simulated": "SIMULATION ONLY — no real people, no real money.",
+  "badge.ai": "AI-generated · fictional",
+  "lang.label": "Language",
+
+  "ai.title": "Before you start",
+  "ai.body": "All faces and voices in this game are AI-generated. These people do not exist. This is a safe educational simulation: no real people, no real money.",
+  "ai.button": "I understand — Start",
+
+  "boot.title": "THE GLITCH MASK",
+  "boot.tagline": "Deepfakes are getting good. Get good first.",
+  "boot.sub": "3 simulated video calls. One of them is a real human. Can you tell who is who?",
+  "boot.start": "START",
+  "boot.howto": "HOW TO PLAY",
+  "boot.sound": "SOUND: ON",
+  "boot.sound-off": "SOUND: OFF",
+  "boot.reduce": "REDUCE EFFECTS: OFF",
+  "boot.reduce-on": "REDUCE EFFECTS: ON",
+  "boot.fact1": "No camera, no real calls, no real payments.",
+  "boot.fact2": "All glitches are drawn in code over fictional faces.",
+  "boot.fact3": "Made for parents and grandparents: tap, look, decide.",
+
+  "how.title": "HOW TO PLAY",
+  "how.1": "A “relative” or “boss” video-calls you with an urgent money problem.",
+  "how.2": "Pinch to zoom. Drag to look around. Tilt your phone — the face tilts too.",
+  "how.3": "Tap anything that looks wrong. Real deepfakes glitch at the eyes, mouth, ears, hair line and neck.",
+  "how.4": "Listen to the voice too, and watch the lips. Then decide: TRUST, VERIFY or REPORT.",
+  "how.5": "One caller is a genuine human. Falsely reporting a real person costs points. Stay sharp, not paranoid.",
+  "how.back": "GOT IT",
+
+  "hud.glitches": "GLITCHES",
+  "hud.hearts": "TRUST",
+  "hud.time": "TIME",
+  "hud.level": "LVL",
+
+  "call.incoming": "INCOMING VIDEO CALL…",
+  "call.answer": "ANSWER",
+  "call.ignore": "IGNORE (skip level)",
+  "call.connected": "CONNECTED",
+  "call.inspect": "INSPECT — pinch to zoom, drag to look, TAP what looks fake",
+  "call.report": "REPORT",
+  "call.next": "MAKE A DECISION",
+  "call.found": "FOUND",
+  "call.miss": "MISS",
+  "call.network": "Low network quality",
+
+  "toast.found": "GLITCH FOUND",
+  "toast.miss": "NOTHING THERE",
+  "toast.ok": "OK",
+  "toast.miss.fake": "Nothing here. Check eyes, lips, ears, hairline and neck.",
+  "toast.miss.real": "Nothing odd here. Maybe this person is real. Still, you can verify through another channel.",
+
+  "voice.replay": "REPLAY",
+  "voice.mute": "MUTE",
+  "voice.unmute": "SOUND ON",
+  "voice.badge": "voice",
+  "voice.novoice": "No voice for this language on your device — showing subtitles only.",
+  "voice.reporthint": "Hear something off? Tap the voice bar to flag it.",
+  "voice.found.title": "VOICE GLITCH",
+  "voice.found.fake": "The voice jumped in pitch and stuttered — cloned voices crack under stress.",
+  "voice.found.real": "This voice is steady and natural. Nothing wrong with it — do not over-report.",
+
+  "dec.title": "WHAT DO YOU DO?",
+  "dec.trust": "TRUST\nSend the money",
+  "dec.verify": "VERIFY\nHang up & call back",
+  "dec.report": "REPORT\nIt is a scam",
+
+  "res.next": "NEXT CALL",
+  "res.finish": "SEE RESULTS",
+  "out.real.tip": "Tip: even when a call looks real, check any money request through another channel.",
+
+  "check.title": "REAL-LIFE CHECKLIST",
+  "check.sub": "If a call feels wrong, work the list. It works on every scam, not just deepfakes.",
+  "check.1": "Hang up and call back on a number you already have.",
+  "check.2": "Ask something only the real person would know.",
+  "check.3": "Never pay with gift cards or crypto under pressure.",
+  "check.4": "Slow down. Real emergencies survive 10 minutes of checking.",
+  "check.done": "DONE",
+
+  "score.title": "SCAN COMPLETE",
+  "score.rank": "RANK",
+  "score.download": "DOWNLOAD CARD",
+  "score.share": "SHARE",
+  "score.replay": "PLAY AGAIN",
+  "score.glitches": "Glitches found",
+  "score.speed": "Speed bonus",
+  "score.decisions": "Right decisions",
+  "score.penalty": "False accusations",
+  "score.total": "TOTAL SCORE",
+  "score.share-fallback": "Copied to clipboard",
+  "share.text": "I scored {score}/100 — {rank} — in THE GLITCH MASK. Can you spot the deepfake?",
+
+  "rank.slayer": "Deepfake Slayer",
+  "rank.hunter": "Scam Hunter",
+  "rank.sharp": "Sharp Eyes",
+  "rank.cautious": "Cautious",
+  "rank.target": "Easy Target",
+
+  "lvl1.who": "MR. DIRECTOR",
+  "lvl1.label": "Video call from work",
+  "lvl1.scenario": [
+    "<b>19:42.</b> A video call from your director. He is on a bad connection, talking fast.",
+    "<span class='quote'>“I am stuck in a meeting with the ministry. I need 2,000 in gift cards in the next 20 minutes or we lose the contract. Buy them now, send me the codes, I will repay you tomorrow.”</span>",
+    "He never calls this late. But it looks like him… and sounds like him."
+  ],
+  "lvl1.speech": [
+    "Listen to me — this is urgent.",
+    "I'm stuck in a meeting with the ministry.",
+    "I need two thousand in gift cards in the next twenty minutes, or we lose the contract.",
+    "Buy them now and send me the codes. I'll pay you back tomorrow.",
+    "Don't tell anyone. Just do it quickly."
+  ],
+  "lvl1.hs0": "The eyes blink at machine speed, or not at all. Real eyelids are lazy.",
+  "lvl1.hs1": "Lip shapes do not match the words — the classic deepfake tell.",
+  "lvl1.hs2": "The ear edge flickers and doubles — boundaries fail first.",
+  "lvl1.hs3": "Skin colour jumps at the neck — the face was pasted on.",
+  "lvl1.hs4": "The collar bends like liquid. Fabric should not melt.",
+
+  "lvl2.who": "SARA (GRANDDAUGHTER)",
+  "lvl2.label": "Video call from family",
+  "lvl2.scenario": [
+    "<b>22:15.</b> Your granddaughter Sara. She is crying, whispering.",
+    "<span class='quote'>“Grandma, please do not tell Mum… I crashed the car and the police want the fine paid tonight. Can you send it by money transfer? I will explain everything tomorrow.”</span>",
+    "She never calls this late. But that is definitely her voice, her glasses…"
+  ],
+  "lvl2.speech": [
+    "Grandma… please don't tell Mum.",
+    "I crashed the car, and the police want the fine paid tonight.",
+    "Can you send it by money transfer right now?",
+    "Please hurry — I'm so scared.",
+    "I'll explain everything tomorrow, I promise."
+  ],
+  "lvl2.hs0": "Hair edges blur into the background — the model cannot draw strands.",
+  "lvl2.hs1": "The glasses frame warps where it crosses the cheek — it bends, glass should not.",
+  "lvl2.hs2": "The earring melts and drifts — jewellery confuses face models.",
+  "lvl2.hs3": "One cheek is suspiciously smooth — real skin has pores everywhere.",
+  "lvl2.hs4": "Words arrive a beat before the lips move — sync drift.",
+
+  "lvl3.who": "BABA (GRANDFATHER)",
+  "lvl3.label": "Video call from family",
+  "lvl3.scenario": [
+    "<b>18:05.</b> Your father. Calm, smiling, a bit grainy.",
+    "<span class='quote'>“We are fine! Your mother says hello. Listen — can you bring her heart medicine on Friday? The pharmacy called, the prescription is ready.”</span>",
+    "No rush. No money. No pressure. But after the last two calls… maybe you should tap a few things anyway?"
+  ],
+  "lvl3.speech": [
+    "Hi, it's me. We're both fine — your mother says hello.",
+    "Listen, can you bring her heart medicine on Friday?",
+    "The pharmacy called; the prescription is ready.",
+    "No rush at all — just whenever you have time.",
+    "Alright, take care. Love you."
+  ],
+
+  "out.fake.trust.verdict": "SCAMMED",
+  "out.fake.trust.head": "You sent the money. It was a deepfake.",
+  "out.fake.trust.facts": [
+    "Lost: the “urgent” money — gone for good.",
+    "Gift cards / crypto = untraceable = unrecoverable.",
+    "The scammers will call again — you are now on a “pays” list."
+  ],
+  "out.fake.verify.verdict": "SAVED (by one call)",
+  "out.fake.verify.head": "You hung up and called back on the real number. Nobody knew anything.",
+  "out.fake.verify.facts": [
+    "A real relative will never object to a callback.",
+    "30 seconds of checking beat a 3,000 scam.",
+    "This is exactly what police and banks recommend."
+  ],
+  "out.fake.report.verdict": "SCAM CAUGHT",
+  "out.fake.report.head": "You spotted the glitches and called it out. Nothing was paid.",
+  "out.fake.report.facts": [
+    "No money lost. The “boss” was pixels.",
+    "Reporting protects the next victim too.",
+    "Best outcome for a fake caller."
+  ],
+  "out.real.trust.verdict": "GENUINE CALL",
+  "out.real.trust.head": "It really was your father. No scam, no loss — just family.",
+  "out.real.trust.facts": [
+    "Not every odd-looking call is a scam.",
+    "Calm voice + no money request + real details = usually fine.",
+    "Still okay to double-check anything that involves money."
+  ],
+  "out.real.verify.verdict": "WISE CHECK",
+  "out.real.verify.head": "You asked to call back — and it was really him. He was happy you checked.",
+  "out.real.verify.facts": [
+    "A real person is never insulted by verification.",
+    "Small cost (one extra call), big protection.",
+    "The habit itself is the win."
+  ],
+  "out.real.report.verdict": "FALSE ALARM",
+  "out.real.report.head": "You reported a real human. He was hurt — and you missed his message.",
+  "out.real.report.facts": [
+    "Penalty: -15 points. Paranoia has a cost too.",
+    "Accusing family damages trust — scammers love that.",
+    "Rule of thumb: verify through another channel, do not accuse."
+  ]
+}
