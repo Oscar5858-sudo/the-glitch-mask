@@ -2,175 +2,142 @@
 
 **Spot the deepfake before it fools you.**
 
-A mobile-first, open-source browser game that teaches everyday people — parents and grandparents especially — to recognise **deepfake video-call scams**. You answer three simulated "urgent" video calls, inspect each caller's face for AI glitches, and decide whether to **Trust, Verify, or Report**. One caller is a real human, so you also learn not to be paranoid.
+A mobile-first, open-source browser game that teaches everyday people, especially parents and grandparents, to recognise **deepfake video-call scams**. You answer three simulated video calls, inspect each caller's face and voice for AI glitches, then decide whether to **Trust, Verify, or Report**.
 
-Built for the poidh bounty **"Build the best AI scam detection game"** → https://poidh.xyz/base/bounty/1586
+Built for the poidh bounty **“Build the best AI scam detection game”** → https://poidh.xyz/base/bounty/1586
 
-> **100% safe and simulated.** No camera, no microphone, no real calls, no real money, no real people. Every "glitch" is drawn in code on top of three fictional portraits.
+> **AI disclosure:** All faces and voices in this game are AI-generated. These people do not exist. This is a safe educational simulation: no real people, no real money.
 
----
+## Live site
 
-## Why it works
+GitHub Pages deploys from `main` via GitHub Actions:
 
-Deepfake scams succeed because victims react emotionally and fast. This game trains the opposite instinct through **muscle memory, not reading**:
+`https://oscar5858-sudo.github.io/the-glitch-mask/`
 
-- **Tactile inspection** — pinch to zoom, drag to look around, tilt the phone and the face tilts with it (gyroscope/touch parallax). This makes people *look closely* at a face, which is the whole skill.
-- **Immediate feedback** — each real glitch you tap shatters that part of the face into a neon wireframe mesh and shows a one-line lesson.
-- **Consequences** — your decision plays out: what the scam would have cost, or what to do in real life.
-- **Anti-paranoia** — Level 3 is a genuine human. Falsely reporting him costs points, teaching people to *verify*, not accuse.
+## What changed in this version
 
----
+- Seven supported languages: English, Spanish, Chinese Simplified, Hindi, Arabic, French and Portuguese.
+- No Persian language option.
+- Language auto-detection on first load, saved in `localStorage`.
+- Language selector on the mandatory AI-disclosure screen and in settings.
+- Arabic uses `dir="rtl"` and mirrored layout details.
+- Every fresh load and every restart shows the AI-disclosure notice before play starts.
+- Always-visible **AI-generated · fictional** badge on the portrait and footer.
+- Web Speech API caller voices after the user taps **Answer**.
+- Live subtitles for every caller line, with subtitles-only fallback when a device has no voice for the selected language.
+- Synthetic/pushy voice feel for fake calls, calmer voice for the genuine call.
+- Mouth/lip animation while speech plays. Fake levels intentionally lag the mouth slightly.
+- Tappable voice waveform clue for fake calls, replay button and speech mute.
+- Existing WebAudio effects remain generated locally with no external files.
 
 ## How to play
 
-1. **Answer** an incoming video call with a scary, urgent story (a "boss" needs gift cards; a "grandchild" needs bail money).
-2. **Inspect** the face: pinch-zoom, drag, tilt. **Tap anything that looks wrong.** Deepfakes glitch first at the **eyes, lips, ears, hairline and neck**.
-3. Each correct tap "breaks" the face into a wireframe and teaches you the tell.
-4. **Decide: Trust, Verify, or Report.** See the consequence.
-5. After three calls, read the **real-life checklist** and get a **shareable score card** with your rank.
+1. Read and acknowledge the AI-disclosure notice.
+2. Pick a language if needed.
+3. Answer the incoming video call.
+4. Pinch to zoom, drag to inspect, and tap suspicious face or voice clues.
+5. Decide: **Trust**, **Verify**, or **Report**.
+6. Finish all three calls and download/share the score card.
 
-**Ranks:** Easy Target → Cautious → Sharp Eyes → Scam Hunter → Deepfake Slayer.
+## Real-life checklist taught by the game
 
-### Levels
-| Level | Caller | Truth | Glitches |
-|---|---|---|---|
-| 1 | "The boss" (man in suit) | Deepfake | 5 obvious: unnatural blink, lip-sync, flickering ear edge, neck colour mismatch, warped collar |
-| 2 | "Granddaughter Sara" (woman with glasses) | Deepfake | 5 subtle: hair-edge blur, glasses-frame warp, melting earring, over-smooth cheek, lip-sync lag |
-| 3 | "Baba" (older bearded man) | **Real human** | None — decide it is genuine; false report costs points |
+- Hang up and call back using a number you already have.
+- Ask a private question only the real person would know.
+- Never pay with gift cards or crypto under pressure.
+- Slow down. A real emergency survives 10 minutes of checking.
 
----
+## Files
 
-## Run locally
-
-It is pure static HTML/CSS/JS — no build step, no dependencies.
-
-```bash
-# any static server works; for example:
-python3 -m http.server 8000
-# then open http://localhost:8000
+```text
+index.html
+style.css
+style-enhancements.css
+js/
+  audio.js
+  game.js
+  levels.js
+  i18n.js
+  enhancements.js
+  i18n/
+    en.json
+    es.json
+    zh.json
+    hi.json
+    ar.json
+    fr.json
+    pt.json
+assets/
+  level1.jpg
+  level2.jpg
+  level3.jpg
+  og-image.png
+  og-00.png ... og-100.png
+share/
+  score-00.html ... score-100.html
+tools/
+  make-og.js
+.github/workflows/
+  pages.yml
+  build-og.yml
 ```
 
-Or just open `index.html` in a browser (some features like the Web Share API need HTTPS, i.e. the deployed site).
+## Languages
 
-### Add the three portraits
-The game references three images that are **not committed** (binary files could not be uploaded automatically). Add your own fictional, non-real portraits:
+String files live in `js/i18n/*.json`. English is the fallback language. The loader detects the browser language, loads `en.json` first, then loads the selected pack.
 
-```
-assets/level1.jpg   # man in a suit        (Level 1)
-assets/level2.jpg   # woman with glasses   (Level 2)
-assets/level3.jpg   # older bearded man    (Level 3, the real human)
-```
+Supported language codes:
 
-Portrait aspect **3:4**, any reasonable resolution. See `assets/README.md`. No real people — use AI-generated or licensed fictional faces.
+| Code | Language | Direction |
+|---|---|---|
+| `en` | English | LTR |
+| `es` | Spanish | LTR |
+| `zh` | Chinese Simplified | LTR |
+| `hi` | Hindi | LTR |
+| `ar` | Arabic | RTL |
+| `fr` | French | LTR |
+| `pt` | Portuguese | LTR |
 
----
+## How to add a language
 
-## Deploy on GitHub Pages
+1. Copy `js/i18n/en.json` to `js/i18n/<code>.json`.
+2. Translate every value, including arrays for scenarios, speech, outcomes and checklist items.
+3. Add the code to `I18N.supported` in `js/i18n.js`.
+4. Add a display label to `I18N.names`.
+5. Add a Web Speech language tag in `voiceTags` inside `js/enhancements.js`.
+6. If it is RTL, set `"meta.dir": "rtl"` and add any needed CSS mirroring.
+7. Test on a 360px-wide viewport.
 
-Two supported ways:
+## Voice notes
 
-**A. GitHub Actions (recommended, already configured)**
-1. Push to `main`.
-2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions** (one time).
-3. The included workflow `.github/workflows/pages.yml` publishes the whole repo automatically on every push.
-4. Your game is live at `https://Oscar5858-sudo.github.io/the-glitch-mask/`.
+Speech uses the browser’s built-in `speechSynthesis`. Voice availability depends on the device and browser. If no matching voice exists, the game keeps showing live subtitles and displays a small notice.
 
-**B. Classic branch deploy**
-1. **Settings → Pages → Source: Deploy from a branch → `main` / root.**
-2. The `.nojekyll` file (already included) stops Jekyll from hiding the `assets` folder.
+Speech starts only after the player taps **Answer**, matching browser autoplay rules. Speech stops when the player leaves the call.
 
-Remember to add the three JPGs to `/assets` before or after deploy — the site works without them but shows empty portraits.
+## Deployment
 
----
+1. Keep the repo public.
+2. Go to **Settings → Pages → Source: GitHub Actions**.
+3. Push to `main`.
+4. The workflow runs `node tools/make-og.js` and deploys the static site.
 
-## Open Graph / share images
+## Open Graph share pages
 
-A static host can't render per-score OG images on the fly, so they are **pre-generated**:
+`tools/make-og.js` generates:
 
-- `assets/og-image.png` — default 1200×630 card referencing the game and the bounty.
-- `assets/og-00.png … og-100.png` — one card per score step of 10.
-- `share/score-00.html … score-100.html` — tiny pages, each with its own `og:image`/`og:title`, that **redirect to `index.html`**. The in-game **Share** button links to the page matching your score, so a shared link shows a card with that score.
+- `assets/og-image.png`
+- `assets/og-00.png` through `assets/og-100.png`
+- `share/score-00.html` through `share/score-100.html`
 
-These are built by **`tools/make-og.js`** — a **zero-dependency** Node script with its own pure-JS PNG encoder and bitmap font (no `npm install`). Regenerate anytime:
+The game rounds the score down to the nearest 10 and shares the matching page.
 
-```bash
-node tools/make-og.js
-```
+## Accessibility
 
-The GitHub Action `.github/workflows/build-og.yml` runs it and commits the PNGs and share pages for you, so they exist on the deployed site without you committing binaries by hand. To trigger it: push a change to `tools/make-og.js`, or run the workflow manually from the **Actions** tab (**Run workflow**).
-
----
-
-## Calibrating hotspots
-
-Tap targets are stored as **percentage coordinates** `{x, y, r}` in `js/levels.js`, so they scale to any image size. The defaults suit typical head-and-shoulders portraits. To match your exact photos:
-
-1. Open the game at `index.html#calibrate=1` (or `#calibrate=2`, `#calibrate=3` for the other levels).
-2. Tap each spot on the face. The page prints a ready-to-paste line like
-   `{ x: 50.0, y: 36.0, r: 8, glitch: 'g-blink', lesson: { en: '', fa: '' } },`
-3. Copy the `x`/`y`/`r` values into the matching hotspot in `js/levels.js`.
-
----
-
-## Accessibility & safety
-
-- Large tap targets, high-contrast neon-on-navy, monospace HUD.
-- **Reduce effects** toggle disables animation and scanlines; also respects `prefers-reduced-motion`. No flashing faster than 3 Hz.
-- **Sound** is off by default (WebAudio synth, no external files) with a mute toggle.
-- **EN / FA** language switch with full right-to-left layout for Persian.
-- Clear, repeated "simulation only" messaging so no one thinks a real relative is involved.
-
----
-
-## Project structure
-
-```
-the-glitch-mask/
-├── index.html                  # app shell + Open Graph defaults
-├── style.css                   # dark-navy neon HUD, mobile-first
-├── js/
-│   ├── i18n.js                 # EN/FA dictionary + RTL
-│   ├── audio.js                # WebAudio synth (no files)
-│   ├── levels.js               # level data, % hotspots, outcomes, ranks
-│   └── game.js                 # game loop, touch zoom/tilt, scoring, scorecard, calibrate mode
-├── assets/
-│   ├── README.md               # how to add the 3 portraits
-│   ├── level1.jpg / level2.jpg / level3.jpg   # add these yourself
-│   └── og-*.png                # generated OG cards (via Action)
-├── share/
-│   └── score-*.html            # generated per-score share pages (via Action)
-├── tools/
-│   └── make-og.js              # zero-dependency OG/PNG generator
-├── .github/workflows/
-│   ├── pages.yml               # deploy to GitHub Pages
-│   └── build-og.yml            # build + commit OG images and share pages
-├── .nojekyll
-├── LICENSE                     # MIT
-└── README.md
-```
-
----
-
-## Screenshots
-
-> Add screenshots here after you drop in the portraits and run the game. Suggested shots:
->
-> 1. Incoming-call screen with the scary story.
-> 2. Inspect phase with a face half-broken into neon wireframe.
-> 3. Decision screen (Trust / Verify / Report).
-> 4. Final score card.
->
-> ```md
-> ![Incoming call](docs/shot-call.png)
-> ![Inspect phase](docs/shot-inspect.png)
-> ![Decision](docs/shot-decision.png)
-> ![Score card](docs/shot-score.png)
-> ```
-
----
+- Mandatory disclosure uses a focusable button and high-contrast full-screen layout.
+- Large tap targets and high-contrast UI.
+- Subtitles are always visible while the caller speaks.
+- Reduce-effects option and `prefers-reduced-motion` support.
+- No flashing faster than 3 Hz.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Use it, fork it, teach with it.
-
-Built for the poidh bounty **"Build the best AI scam detection game"** → https://poidh.xyz/base/bounty/1586
+MIT. See `LICENSE`.
