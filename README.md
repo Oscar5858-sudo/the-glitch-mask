@@ -2,7 +2,7 @@
 
 **Spot the deepfake before it fools you.**
 
-A mobile-first, open-source browser game that teaches everyday people, especially parents and grandparents, to recognise deepfake video-call scams. Players answer three simulated calls, inspect faces and voices, then choose **Trust, Verify, or Report**.
+A mobile-first, open-source browser game that teaches everyday people, especially parents and grandparents, to recognise deepfake video-call scams. Players answer six simulated calls, inspect faces and voices, then choose **Trust, Verify, or Report**. Four callers are deepfakes and two are genuine people.
 
 Built for the poidh bounty “Build the best AI scam detection game”: https://poidh.xyz/base/bounty/1586
 
@@ -25,17 +25,18 @@ The source keeps one structured language pack at `js/i18n/en.json`. Additional l
 3. The caller speaks through the Web Speech API while English subtitles remain visible.
 4. The player pinches, drags, and taps suspicious visual or voice clues.
 5. The player chooses Trust, Verify, or Report.
-6. After all calls, the game shows a real-life checklist and an English score/share card.
+6. After all six calls, the game shows a real-life checklist and an English score/share card (0 to 100).
 
 ## Fairness rules
 
 - The simulation never uses real people, real calls, or real money.
 - Fake callers contain discoverable visual and voice clues.
-- The genuine caller contains no planted glitches.
+- The two genuine callers contain no planted glitches, and no caller's appearance is ever a clue; every lesson explains whether a glitch or a behaviour gave it away.
 - Reporting the genuine caller costs points, teaching verification rather than paranoia.
 - Voice availability varies by device; subtitles always preserve the complete message.
 - Reduce Effects disables unnecessary motion, and no effect flashes faster than 3 Hz.
-- The score rewards found clues, correct decisions, and speed; it penalises false accusations.
+- The score rewards found clues, correct decisions, and speed across six levels; it penalises false accusations.
+- Each call has at least 45 seconds, the timer can be paused, and an accessibility mode removes the timer entirely.
 
 ## Real-life checklist
 
@@ -46,7 +47,9 @@ The source keeps one structured language pack at `js/i18n/en.json`. Additional l
 
 ## Voice behaviour
 
-Speech begins only after the player taps **Answer**. The game prefers a natural English voice, first checking enhanced/natural voices and then `en-US` or `en-GB`. If no English voice is installed, subtitles remain visible and the game displays a notice. Fake calls use a slightly synthetic rate/pitch and intentional lip lag; the genuine call is calmer and synchronised.
+Speech begins only after the player taps **Answer**. The game prefers a natural English voice, first checking enhanced/natural voices and then `en-US` or `en-GB`. If no English voice is installed, subtitles remain visible and the game displays a notice.
+
+Each caller has a voice profile matched to the person on screen: the game looks for a male or female system voice by name, then applies that caller's pitch and rate, so the young man sounds young, the older woman sounds older, and the middle-aged callers sit in between. The Web Speech API exposes no true age or gender switch, so this is a best-effort match rather than a guarantee on every device. Fake calls add a slight synthetic pitch/rate shift and intentional lip lag; the genuine callers are calmer and synchronised.
 
 ## Files
 
@@ -62,9 +65,7 @@ js/
   enhancements.js
   i18n/en.json
 assets/
-  level1.jpg
-  level2.jpg
-  level3.jpg
+  level1.jpg ... level6.jpg
   og-image.png
   og-00.png ... og-100.png
 share/

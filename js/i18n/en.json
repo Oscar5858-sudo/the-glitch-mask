@@ -3,38 +3,37 @@
   "meta.name": "English",
   "footer.simulated": "SIMULATION ONLY — no real people, no real money.",
   "badge.ai": "AI-generated · fictional",
-  "lang.label": "Language",
-
   "ai.title": "Before you start",
   "ai.body": "All faces and voices in this game are AI-generated. These people do not exist. This is a safe educational simulation: no real people, no real money.",
   "ai.button": "I understand — Start",
-
   "boot.title": "THE GLITCH MASK",
   "boot.tagline": "Deepfakes are getting good. Get good first.",
-  "boot.sub": "3 simulated video calls. One of them is a real human. Can you tell who is who?",
+  "boot.sub": "6 simulated video calls. Two of them are real humans. Can you tell who is who?",
   "boot.start": "START",
   "boot.howto": "HOW TO PLAY",
   "boot.sound": "SOUND: ON",
   "boot.sound-off": "SOUND: OFF",
   "boot.reduce": "REDUCE EFFECTS: OFF",
   "boot.reduce-on": "REDUCE EFFECTS: ON",
+  "boot.timer": "TIMER: ON",
+  "boot.timer-off": "TIMER: OFF (ACCESSIBILITY)",
   "boot.fact1": "No camera, no real calls, no real payments.",
   "boot.fact2": "All glitches are drawn in code over fictional faces.",
   "boot.fact3": "Made for parents and grandparents: tap, look, decide.",
-
   "how.title": "HOW TO PLAY",
-  "how.1": "A “relative” or “boss” video-calls you with an urgent money problem.",
+  "how.1": "A relative, a friend or a boss video-calls you with a problem.",
   "how.2": "Pinch to zoom. Drag to look around. Tilt your phone — the face tilts too.",
-  "how.3": "Tap anything that looks wrong. Real deepfakes glitch at the eyes, mouth, ears, hair line and neck.",
+  "how.3": "Zoom in first: deepfake artifacts are faint at full size. Then tap anything that looks wrong — eyes, mouth, ears, hair line, neck.",
   "how.4": "Listen to the voice too, and watch the lips. Then decide: TRUST, VERIFY or REPORT.",
-  "how.5": "One caller is a genuine human. Falsely reporting a real person costs points. Stay sharp, not paranoid.",
+  "how.5": "Two callers are genuine humans. Falsely reporting a real person costs points. Stay sharp, not paranoid.",
   "how.back": "GOT IT",
-
   "hud.glitches": "GLITCHES",
   "hud.hearts": "TRUST",
   "hud.time": "TIME",
   "hud.level": "LVL",
-
+  "hud.pause": "PAUSE",
+  "hud.resume": "RESUME",
+  "hud.paused": "PAUSED — the timer is stopped.",
   "call.incoming": "INCOMING VIDEO CALL…",
   "call.answer": "ANSWER",
   "call.ignore": "IGNORE (skip level)",
@@ -45,13 +44,11 @@
   "call.found": "FOUND",
   "call.miss": "MISS",
   "call.network": "Low network quality",
-
   "toast.found": "GLITCH FOUND",
   "toast.miss": "NOTHING THERE",
   "toast.ok": "OK",
-  "toast.miss.fake": "Nothing here. Check eyes, lips, ears, hairline and neck.",
+  "toast.miss.fake": "Nothing here. Zoom in and check eyes, lips, ears, hairline and neck.",
   "toast.miss.real": "Nothing odd here. Maybe this person is real. Still, you can verify through another channel.",
-
   "voice.replay": "REPLAY",
   "voice.mute": "MUTE",
   "voice.unmute": "SOUND ON",
@@ -61,16 +58,14 @@
   "voice.found.title": "VOICE GLITCH",
   "voice.found.fake": "The voice jumped in pitch and stuttered — cloned voices crack under stress.",
   "voice.found.real": "This voice is steady and natural. Nothing wrong with it — do not over-report.",
-
   "dec.title": "WHAT DO YOU DO?",
   "dec.trust": "TRUST\nSend the money",
   "dec.verify": "VERIFY\nHang up & call back",
   "dec.report": "REPORT\nIt is a scam",
-
   "res.next": "NEXT CALL",
   "res.finish": "SEE RESULTS",
+  "res.tell": "WHAT GAVE IT AWAY",
   "out.real.tip": "Tip: even when a call looks real, check any money request through another channel.",
-
   "check.title": "REAL-LIFE CHECKLIST",
   "check.sub": "If a call feels wrong, work the list. It works on every scam, not just deepfakes.",
   "check.1": "Hang up and call back on a number you already have.",
@@ -78,7 +73,6 @@
   "check.3": "Never pay with gift cards or crypto under pressure.",
   "check.4": "Slow down. Real emergencies survive 10 minutes of checking.",
   "check.done": "DONE",
-
   "score.title": "SCAN COMPLETE",
   "score.rank": "RANK",
   "score.download": "DOWNLOAD CARD",
@@ -91,19 +85,17 @@
   "score.total": "TOTAL SCORE",
   "score.share-fallback": "Copied to clipboard",
   "share.text": "I scored {score}/100 — {rank} — in THE GLITCH MASK. Can you spot the deepfake?",
-
   "rank.slayer": "Deepfake Slayer",
   "rank.hunter": "Scam Hunter",
   "rank.sharp": "Sharp Eyes",
   "rank.cautious": "Cautious",
   "rank.target": "Easy Target",
-
   "lvl1.who": "MR. DIRECTOR",
   "lvl1.label": "Video call from work",
   "lvl1.scenario": [
-    "<b>19:42.</b> A video call from your director. He is on a bad connection, talking fast.",
+    "<b>19:42.</b> A video call from your director. The picture keeps breaking up, and he is talking fast.",
     "<span class='quote'>“I am stuck in a meeting with the ministry. I need 2,000 in gift cards in the next 20 minutes or we lose the contract. Buy them now, send me the codes, I will repay you tomorrow.”</span>",
-    "He never calls this late. But it looks like him… and sounds like him."
+    "He has never called this late. But the face looks right, and so does the voice."
   ],
   "lvl1.speech": [
     "Listen to me — this is urgent.",
@@ -112,87 +104,144 @@
     "Buy them now and send me the codes. I'll pay you back tomorrow.",
     "Don't tell anyone. Just do it quickly."
   ],
-  "lvl1.hs0": "The eyes blink at machine speed, or not at all. Real eyelids are lazy.",
-  "lvl1.hs1": "Lip shapes do not match the words — the classic deepfake tell.",
-  "lvl1.hs2": "The ear edge flickers and doubles — boundaries fail first.",
-  "lvl1.hs3": "Skin colour jumps at the neck — the face was pasted on.",
-  "lvl1.hs4": "The collar bends like liquid. Fabric should not melt.",
-
-  "lvl2.who": "SARA (GRANDDAUGHTER)",
-  "lvl2.label": "Video call from family",
+  "lvl1.hs0": "The blink freezes mid-way for a frame — real eyelids never hitch like that. That is the tell.",
+  "lvl1.hs1": "The lips arrive a beat late and the teeth smear together. The shapes do not match the words.",
+  "lvl1.hs2": "The ear edge doubles and shivers when he turns. Face boundaries break first.",
+  "lvl1.hs3": "Skin tone jumps at the jawline — the face was pasted onto the neck. Real skin shades smoothly.",
+  "lvl1.hs4": "The hairline flickers and strands melt into the forehead. Generators still struggle with fine hair.",
+  "lvl1.tell": "A frozen blink, lips that drifted out of sync, and shimmering edges at the ear and neck. The behaviour was the second tell — a 19:42 demand for gift cards with a 20-minute deadline. No real director pays a contract with gift cards.",
+  "lvl2.who": "HELEN (COLLEAGUE)",
+  "lvl2.label": "Video call from work",
   "lvl2.scenario": [
-    "<b>22:15.</b> Your granddaughter Sara. She is crying, whispering.",
-    "<span class='quote'>“Grandma, please do not tell Mum… I crashed the car and the police want the fine paid tonight. Can you send it by money transfer? I will explain everything tomorrow.”</span>",
-    "She never calls this late. But that is definitely her voice, her glasses…"
+    "<b>15:20.</b> Your colleague Helen, calling from her desk. Steady picture, good light, no rush in her voice.",
+    "<span class='quote'>“Quick one — can we move Thursday's review to Friday at ten? I have the client walkthrough Thursday morning. If Friday is bad, tell me and I will find another slot.”</span>",
+    "She waits for your answer. No deadline, no money, no secret — and she offers to put it in writing."
   ],
   "lvl2.speech": [
-    "Grandma… please don't tell Mum.",
-    "I crashed the car, and the police want the fine paid tonight.",
-    "Can you send it by money transfer right now?",
-    "Please hurry — I'm so scared.",
-    "I'll explain everything tomorrow, I promise."
+    "Quick one — can we move Thursday's review to Friday at ten?",
+    "I've got the client walkthrough Thursday morning.",
+    "If Friday's bad, tell me and I'll find another slot.",
+    "I'll send a new invite either way — check it when you can.",
+    "And call the office line if you want to confirm. No rush at all."
   ],
-  "lvl2.hs0": "Hair edges blur into the background — the model cannot draw strands.",
-  "lvl2.hs1": "The glasses frame warps where it crosses the cheek — it bends, glass should not.",
-  "lvl2.hs2": "The earring melts and drifts — jewellery confuses face models.",
-  "lvl2.hs3": "One cheek is suspiciously smooth — real skin has pores everywhere.",
-  "lvl2.hs4": "Words arrive a beat before the lips move — sync drift.",
-
-  "lvl3.who": "BABA (GRANDFATHER)",
-  "lvl3.label": "Video call from family",
+  "lvl2.tell": "Nothing glitched: the eyes, the edges and the voice all stayed clean. But appearance alone proves nothing — a flawless face is not evidence of anything. What made this call safe was behaviour: a small scheduling request, no money, no secrecy, no deadline, and an open offer to confirm through another channel.",
+  "lvl3.who": "NINA (OLD FRIEND)",
+  "lvl3.label": "Video call from a friend",
   "lvl3.scenario": [
-    "<b>18:05.</b> Your father. Calm, smiling, a bit grainy.",
-    "<span class='quote'>“We are fine! Your mother says hello. Listen — can you bring her heart medicine on Friday? The pharmacy called, the prescription is ready.”</span>",
-    "No rush. No money. No pressure. But after the last two calls… maybe you should tap a few things anyway?"
+    "<b>21:10.</b> Nina, a friend you have not spoken to in a year. She is smiling and leaning close to the camera.",
+    "<span class='quote'>“I have to tell you about this bot — private, invite only. Three times your money in a week, guaranteed. I can get you in tonight, but the window closes at midnight. Send the USDT to the wallet I message you. Tell no one, okay?”</span>",
+    "Three times in a week. Tonight only. And she has never mentioned crypto before."
   ],
   "lvl3.speech": [
-    "Hi, it's me. We're both fine — your mother says hello.",
-    "Listen, can you bring her heart medicine on Friday?",
-    "The pharmacy called; the prescription is ready.",
-    "No rush at all — just whenever you have time.",
-    "Alright, take care. Love you."
+    "Oh my god, I have to tell you about this bot.",
+    "It's private, invite only. Three times your money in a week — guaranteed.",
+    "I can get you in tonight, but the window closes at midnight.",
+    "Just send the USDT to the wallet I message you.",
+    "And don't tell anyone, okay? This stays between us."
   ],
-
+  "lvl3.hs0": "The pupils stop tracking together — one drifts a half-second behind. Eyes are the first thing generators get wrong.",
+  "lvl3.hs1": "Her mouth keeps shaping words after the sentence ends. Lip-sync drift shows up when someone talks fast.",
+  "lvl3.hs2": "Strands near the parting dissolve into the background. Fine hair still defeats most face models.",
+  "lvl3.hs3": "The jaw edge ripples against her hair — that is the mask boundary sliding, not a camera artifact.",
+  "lvl3.hs4": "A band of colour jumps across her throat. Head and neck were generated as separate pieces.",
+  "lvl3.tell": "Drifting pupils, a mouth that kept moving after the sentence, and a rippling jaw edge. The behaviour was louder — guaranteed triple returns, a midnight deadline, a crypto wallet, and “tell no one”. Real friends do not sell guaranteed money.",
+  "lvl4.who": "DAD (YOUR FATHER)",
+  "lvl4.label": "Video call from family",
+  "lvl4.scenario": [
+    "<b>23:05.</b> Your father, whispering, holding the phone too close. The room behind him is dark.",
+    "<span class='quote'>“Listen — it is about your son. He was picked up tonight, they say he owes money, four thousand, and they want it before morning. Do not tell your mother, she will panic. Send it in crypto, the man gave me a wallet.”</span>",
+    "Dad has never once asked you for crypto. And why would he be whispering in his own house?"
+  ],
+  "lvl4.speech": [
+    "Listen, it's about your son. Don't wake your mother.",
+    "He was picked up tonight. They say he owes money — four thousand.",
+    "They want it before morning, or they'll press charges.",
+    "Send it in crypto. The man gave me a wallet address.",
+    "And don't tell anyone. Just do it quickly."
+  ],
+  "lvl4.hs0": "Both irises jump for a single frame — a hitch no real eye makes.",
+  "lvl4.hs1": "The beard hairs over his lips twitch against the words. Micro-motion desync, easy to miss at full size.",
+  "lvl4.hs2": "The beard line smears into his cheek for a few pixels. Edges thin out where texture gets complex.",
+  "lvl4.hs3": "The same grey strand repeats twice at his temple. Generators recycle texture when they run out of detail.",
+  "lvl4.hs4": "The ear canal blurs and re-forms when he turns. Ears are still the weakest structure in face models.",
+  "lvl4.hs5": "The beard's shadow does not move with his chin. Light and geometry disagree by a few frames.",
+  "lvl4.tell": "Single-frame eye jumps, beard hairs twitching against the words, and an ear that re-forms when he turns. The behaviour was the real alarm — 23:05, whispering, four thousand in crypto before morning, and “do not tell your mother”. Real family emergencies survive a callback.",
+  "lvl5.who": "SAM (FRIEND)",
+  "lvl5.label": "Video call from a friend",
+  "lvl5.scenario": [
+    "<b>11:40.</b> Sam, on a Saturday morning, coffee in hand, camera propped against a cereal box.",
+    "<span class='quote'>“Are we still on for the hike tomorrow? I can pick you up at eight, or we take your car — whatever is easier. Bring the good thermos, the one that actually keeps tea hot.”</span>",
+    "No money. No deadline. He is already arguing about the thermos."
+  ],
+  "lvl5.speech": [
+    "Hey! Are we still on for the hike tomorrow?",
+    "I can pick you up at eight, or we take your car — whatever's easier.",
+    "Bring the good thermos, the one that actually keeps tea hot.",
+    "Also, is your brother coming? He never answers my messages.",
+    "Okay, see you tomorrow. Don't be late like last time."
+  ],
+  "lvl5.tell": "Nothing glitched: clean edges, steady eyes, a natural voice. And appearance proves nothing — a familiar face is not evidence. What made this call safe was behaviour: casual plans, no money, no urgency, no secrecy, and a joke at your expense.",
+  "lvl6.who": "AUNT MARIA (ABROAD)",
+  "lvl6.label": "Video call from family",
+  "lvl6.scenario": [
+    "<b>04:12.</b> Your aunt, calling from abroad. The picture keeps freezing, and her voice arrives half a second late.",
+    "<span class='quote'>“My purse was stolen at the airport — passport, cards, everything. The hotel needs 2,500 by noon or they call the police. I am so embarrassed. Please, just this once, and do not tell your mother yet. Send it to the account I message you.”</span>",
+    "She looks exhausted. It is four in the morning. And she is asking you to keep it secret."
+  ],
+  "lvl6.speech": [
+    "Please pick up, please pick up.",
+    "My purse was stolen at the airport — passport, cards, everything.",
+    "The hotel needs two thousand five hundred by noon, or they'll call the police.",
+    "I'm so embarrassed. Please, just this once.",
+    "And don't tell your mother yet. Send it to the account I message you."
+  ],
+  "lvl6.hs0": "The lower lash line flickers out and back. Detail that fine rarely survives generation.",
+  "lvl6.hs1": "The corners of her mouth smear when she smiles. Soft tissue is the hardest thing to keep consistent.",
+  "lvl6.hs2": "A patch of scalp shows through the hair for one frame. That is temporal flicker in the hair matte.",
+  "lvl6.hs3": "Her cheekbone shadow shifts against the light. Lighting is baked per frame, not per scene.",
+  "lvl6.hs4": "The tendons in her neck stay perfectly still while she talks. Real necks move.",
+  "lvl6.hs5": "The jawline softens and re-sharpens. The face mask is being re-fitted every few frames.",
+  "lvl6.tell": "A flickering lash line, a smile that smears, and a jaw that keeps re-sharpening. The behaviour was the oldest script there is — 04:12, a stolen passport, a noon deadline, a transfer to a stranger's account, and “do not tell your mother”.",
   "out.fake.trust.verdict": "SCAMMED",
   "out.fake.trust.head": "You sent the money. It was a deepfake.",
   "out.fake.trust.facts": [
     "Lost: the “urgent” money — gone for good.",
-    "Gift cards / crypto = untraceable = unrecoverable.",
+    "Gift cards and crypto are untraceable and unrecoverable.",
     "The scammers will call again — you are now on a “pays” list."
   ],
   "out.fake.verify.verdict": "SAVED (by one call)",
-  "out.fake.verify.head": "You hung up and called back on the real number. Nobody knew anything.",
+  "out.fake.verify.head": "You hung up and called back on a number you already had. Nobody knew anything about it.",
   "out.fake.verify.facts": [
-    "A real relative will never object to a callback.",
-    "30 seconds of checking beat a 3,000 scam.",
+    "A real relative, friend or colleague will never object to a callback.",
+    "Thirty seconds of checking beat a 3,000 scam.",
     "This is exactly what police and banks recommend."
   ],
   "out.fake.report.verdict": "SCAM CAUGHT",
   "out.fake.report.head": "You spotted the glitches and called it out. Nothing was paid.",
   "out.fake.report.facts": [
-    "No money lost. The “boss” was pixels.",
+    "No money lost. The “caller” was pixels.",
     "Reporting protects the next victim too.",
     "Best outcome for a fake caller."
   ],
   "out.real.trust.verdict": "GENUINE CALL",
-  "out.real.trust.head": "It really was your father. No scam, no loss — just family.",
+  "out.real.trust.head": "It really was them. No scam, no loss — just a normal call.",
   "out.real.trust.facts": [
     "Not every odd-looking call is a scam.",
-    "Calm voice + no money request + real details = usually fine.",
-    "Still okay to double-check anything that involves money."
+    "Calm voice, no money request, real details — usually fine.",
+    "Still fine to double-check anything that involves money."
   ],
   "out.real.verify.verdict": "WISE CHECK",
-  "out.real.verify.head": "You asked to call back — and it was really him. He was happy you checked.",
+  "out.real.verify.head": "You asked to call back — and it really was them. They were glad you checked.",
   "out.real.verify.facts": [
     "A real person is never insulted by verification.",
     "Small cost (one extra call), big protection.",
     "The habit itself is the win."
   ],
   "out.real.report.verdict": "FALSE ALARM",
-  "out.real.report.head": "You reported a real human. He was hurt — and you missed his message.",
+  "out.real.report.head": "You reported a real person. It damaged trust — and you missed what they were actually saying.",
   "out.real.report.facts": [
     "Penalty: -15 points. Paranoia has a cost too.",
-    "Accusing family damages trust — scammers love that.",
+    "Accusing people damages trust — scammers love that.",
     "Rule of thumb: verify through another channel, do not accuse."
   ]
 }
