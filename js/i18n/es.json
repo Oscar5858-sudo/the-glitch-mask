@@ -1,0 +1,198 @@
+{
+  "meta.dir": "ltr",
+  "meta.name": "Español",
+  "footer.simulated": "SOLO SIMULACIÓN — sin personas reales, sin dinero real.",
+  "badge.ai": "generado por IA · ficticio",
+  "lang.label": "Idioma",
+
+  "ai.title": "Antes de empezar",
+  "ai.body": "Todas las caras y voces de este juego están generadas por IA. Estas personas no existen. Esto es una simulación educativa segura: sin personas reales, sin dinero real.",
+  "ai.button": "Lo entiendo — Empezar",
+
+  "boot.title": "LA MÁSCARA GLITCH",
+  "boot.tagline": "Los deepfakes mejoran. Méjorate tú primero.",
+  "boot.sub": "3 videollamadas simuladas. Una es una persona real. ¿Sabes distinguirlas?",
+  "boot.start": "EMPEZAR",
+  "boot.howto": "CÓMO JUGAR",
+  "boot.sound": "SONIDO: SÍ",
+  "boot.sound-off": "SONIDO: NO",
+  "boot.reduce": "REDUCIR EFECTOS: NO",
+  "boot.reduce-on": "REDUCIR EFECTOS: SÍ",
+  "boot.fact1": "Sin cámara, sin llamadas reales, sin pagos reales.",
+  "boot.fact2": "Todos los fallos se dibujan con código sobre caras ficticias.",
+  "boot.fact3": "Hecho para padres y abuelos: toca, mira, decide.",
+
+  "how.title": "CÓMO JUGAR",
+  "how.1": "Un “familiar” o un “jefe” te videollama con un problema urgente de dinero.",
+  "how.2": "Pellizca para ampliar. Arrastra para mirar. Inclina el móvil y la cara se inclina.",
+  "how.3": "Toca todo lo que parezca raro. Los deepfakes fallan en ojos, boca, orejas, nacimiento del pelo y cuello.",
+  "how.4": "Escucha también la voz y mira los labios. Luego decide: CONFIAR, VERIFICAR o DENUNCIAR.",
+  "how.5": "Una de las personas es real. Denunciarla por error resta puntos. Sé agudo, no paranoico.",
+  "how.back": "ENTENDIDO",
+
+  "hud.glitches": "FALLOS",
+  "hud.hearts": "CONFIANZA",
+  "hud.time": "TIEMPO",
+  "hud.level": "NIV",
+
+  "call.incoming": "VIDEOLLAMADA ENTRANTE…",
+  "call.answer": "RESPONDER",
+  "call.ignore": "IGNORAR (saltar nivel)",
+  "call.connected": "CONECTADO",
+  "call.inspect": "INSPECCIONA — amplía, arrastra, TOCA lo que parezca falso",
+  "call.report": "DENUNCIAR",
+  "call.next": "TOMA UNA DECISIÓN",
+  "call.found": "ENCONTRADO",
+  "call.miss": "FALLO",
+  "call.network": "Mala calidad de red",
+
+  "toast.found": "FALLO ENCONTRADO",
+  "toast.miss": "AQUÍ NO HAY NADA",
+  "toast.ok": "VALE",
+  "toast.miss.fake": "Aquí no hay nada. Mira ojos, labios, orejas, pelo y cuello.",
+  "toast.miss.real": "Nada raro aquí. Quizá esta persona sea real. Aún así, puedes verificar por otro canal.",
+
+  "voice.replay": "REPETIR",
+  "voice.mute": "SILENCIAR",
+  "voice.unmute": "ACTIVAR SONIDO",
+  "voice.badge": "voz",
+  "voice.novoice": "No hay voz para este idioma en tu dispositivo — solo subtítulos.",
+  "voice.reporthint": "¿Oyes algo raro? Toca la barra de voz para marcarlo.",
+  "voice.found.title": "FALLO DE VOZ",
+  "voice.found.fake": "La voz saltó de tono y se trabó — las voces clonadas se rompen bajo presión.",
+  "voice.found.real": "Esta voz es estable y natural. No tiene nada malo — no denuncies de más.",
+
+  "dec.title": "¿QUÉ HACES?",
+  "dec.trust": "CONFIAR\nEnviar el dinero",
+  "dec.verify": "VERIFICAR\nColgar y llamar tú",
+  "dec.report": "DENUNCIAR\nEs una estafa",
+
+  "res.next": "SIGUIENTE LLAMADA",
+  "res.finish": "VER RESULTADOS",
+  "out.real.tip": "Consejo: aunque la llamada parezca real, comprueba cualquier petición de dinero por otro canal.",
+
+  "check.title": "LISTA PARA LA VIDA REAL",
+  "check.sub": "Si una llamada te da mala espina, usa la lista. Sirve para cualquier estafa, no solo deepfakes.",
+  "check.1": "Cuelga y llama tú a un número que ya tengas.",
+  "check.2": "Pregunta algo que solo sabría la persona real.",
+  "check.3": "Nunca pagues con tarjetas regalo o cripto bajo presión.",
+  "check.4": "Ve despacio. Una emergencia real aguanta 10 minutos de comprobación.",
+  "check.done": "LISTO",
+
+  "score.title": "ANÁLISIS COMPLETO",
+  "score.rank": "RANGO",
+  "score.download": "DESCARGAR TARJETA",
+  "score.share": "COMPARTIR",
+  "score.replay": "JUGAR OTRA VEZ",
+  "score.glitches": "Fallos encontrados",
+  "score.speed": "Bonus de rapidez",
+  "score.decisions": "Decisiones correctas",
+  "score.penalty": "Acusaciones falsas",
+  "score.total": "PUNTUACIÓN TOTAL",
+  "score.share-fallback": "Copiado al portapapeles",
+  "share.text": "He sacado {score}/100 — {rank} — en LA MÁSCARA GLITCH. ¿Sabrías detectar el deepfake?",
+
+  "rank.slayer": "Caza-deepfakes",
+  "rank.hunter": "Cazador de estafas",
+  "rank.sharp": "Ojo agudo",
+  "rank.cautious": "Prudente",
+  "rank.target": "Presa fácil",
+
+  "lvl1.who": "EL DIRECTOR",
+  "lvl1.label": "Videollamada del trabajo",
+  "lvl1.scenario": [
+    "<b>19:42.</b> Una videollamada de tu director. Tiene mala conexión y habla muy rápido.",
+    "<span class='quote'>“Estoy atrapado en una reunión con el ministerio. Necesito 2.000 en tarjetas regalo en los próximos 20 minutos o perdemos el contrato. Cómpralas ya, mándame los códigos, te lo devuelvo mañana.”</span>",
+    "Nunca llama tan tarde. Pero parece él… y suena como él."
+  ],
+  "lvl1.speech": [
+    "Escúchame, esto es urgente.",
+    "Estoy atrapado en una reunión con el ministerio.",
+    "Necesito dos mil en tarjetas regalo en los próximos veinte minutos, o perdemos el contrato.",
+    "Cómpralas ahora y mándame los códigos. Te lo devuelvo mañana.",
+    "No se lo digas a nadie. Házlo rápido."
+  ],
+  "lvl1.hs0": "Los ojos parpadean a velocidad de máquina, o no parpadean. Los párpados reales son perezosos.",
+  "lvl1.hs1": "La forma de los labios no coincide con las palabras — la señal clásica del deepfake.",
+  "lvl1.hs2": "El borde de la oreja parpadea y se duplica — los bordes fallan primero.",
+  "lvl1.hs3": "El color de la piel salta en el cuello — la cara está pegada encima.",
+  "lvl1.hs4": "El cuello de la camisa se dobla como un líquido. La tela no se derrite.",
+
+  "lvl2.who": "SARA (NIETA)",
+  "lvl2.label": "Videollamada familiar",
+  "lvl2.scenario": [
+    "<b>22:15.</b> Tu nieta Sara. Está llorando, susurrando.",
+    "<span class='quote'>“Abuela, por favor no se lo digas a mamá… he chocado el coche y la policía quiere la multa pagada esta noche. ¿Puedes hacer una transferencia? Mañana te lo explico todo.”</span>",
+    "Nunca llama tan tarde. Pero esa es su voz, sus gafas…"
+  ],
+  "lvl2.speech": [
+    "Abuela… por favor, no se lo digas a mamá.",
+    "He chocado el coche y la policía quiere la multa pagada esta noche.",
+    "¿Puedes hacer una transferencia ahora mismo?",
+    "Date prisa, por favor — tengo mucho miedo.",
+    "Mañana te lo explico todo, te lo prometo."
+  ],
+  "lvl2.hs0": "El pelo se difumina en el fondo — el modelo no sabe dibujar mechones.",
+  "lvl2.hs1": "La montura de las gafas se deforma al cruzar la mejilla — el cristal no se dobla.",
+  "lvl2.hs2": "El pendiente se derrite y se desplaza — las joyas confunden a los modelos de caras.",
+  "lvl2.hs3": "Una mejilla está sospechosamente lisa — la piel real tiene poros por todas partes.",
+  "lvl2.hs4": "Las palabras llegan antes que el movimiento de los labios — desfase de sincronía.",
+
+  "lvl3.who": "PAPÁ (ABUELO)",
+  "lvl3.label": "Videollamada familiar",
+  "lvl3.scenario": [
+    "<b>18:05.</b> Tu padre. Tranquilo, sonriente, con algo de grano.",
+    "<span class='quote'>“¡Estamos bien! Tu madre te manda saludos. Oye, ¿puedes traer su medicina del corazón el viernes? Llamó la farmacia, la receta está lista.”</span>",
+    "Sin prisa. Sin dinero. Sin presión. Pero después de las dos llamadas anteriores… ¿quizá deberías comprobar algunas cosas igualmente?"
+  ],
+  "lvl3.speech": [
+    "Hola, soy yo. Estamos bien los dos — tu madre te manda saludos.",
+    "Oye, ¿puedes traer su medicina del corazón el viernes?",
+    "Llamó la farmacia; la receta ya está lista.",
+    "Sin ninguna prisa — cuando tengas tiempo.",
+    "Bueno, cuídate. Un beso."
+  ],
+
+  "out.fake.trust.verdict": "TE ESTAFARON",
+  "out.fake.trust.head": "Enviaste el dinero. Era un deepfake.",
+  "out.fake.trust.facts": [
+    "Perdido: el dinero “urgente” — para siempre.",
+    "Tarjetas regalo / cripto = sin rastro = irrecuperable.",
+    "Los estafadores volverán a llamar — ya estás en la lista de los que pagan."
+  ],
+  "out.fake.verify.verdict": "A SALVO (por una llamada)",
+  "out.fake.verify.head": "Colgaste y llamaste al número real. Nadie sabía nada.",
+  "out.fake.verify.facts": [
+    "Un familiar de verdad nunca se opone a que le devuelvas la llamada.",
+    "30 segundos de comprobación vencieron a una estafa de 3.000.",
+    "Es exactamente lo que recomiendan la policía y los bancos."
+  ],
+  "out.fake.report.verdict": "ESTAFA DETECTADA",
+  "out.fake.report.head": "Viste los fallos y lo denunciaste. No se pagó nada.",
+  "out.fake.report.facts": [
+    "Ningún dinero perdido. El “jefe” eran píxeles.",
+    "Denunciar también protege a la siguiente víctima.",
+    "El mejor final para una llamada falsa."
+  ],
+  "out.real.trust.verdict": "LLAMADA AUTÉNTICA",
+  "out.real.trust.head": "Era de verdad tu padre. Ni estafa ni pérdida — solo familia.",
+  "out.real.trust.facts": [
+    "No toda llamada rara es una estafa.",
+    "Voz tranquila + nada de dinero + detalles reales = normalmente bien.",
+    "Aún así, está bien comprobar todo lo que implique dinero."
+  ],
+  "out.real.verify.verdict": "COMPROBACIÓN SABIA",
+  "out.real.verify.head": "Pediste llamar tú — y era él de verdad. Se alegró de que comprobaras.",
+  "out.real.verify.facts": [
+    "A una persona real nunca le ofende que la verifiques.",
+    "Coste pequeño (una llamada más), gran protección.",
+    "El hábito en sí ya es la victoria."
+  ],
+  "out.real.report.verdict": "FALSA ALARMA",
+  "out.real.report.head": "Denunciaste a una persona real. Le dolíó — y te perdiste su mensaje.",
+  "out.real.report.facts": [
+    "Penalización: -15 puntos. La paranoia también cuesta.",
+    "Acusar a la familia rompe la confianza — a los estafadores les encanta.",
+    "Regla de oro: verifica por otro canal, no acuses."
+  ]
+}
