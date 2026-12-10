@@ -1,0 +1,38 @@
+name: Build OG images & share pages
+
+# Generates the Open Graph PNGs and per-score share pages with the zero-dependency
+# Node script, then commits them back to the branch. Runs on every push that could
+# affect them, and can be triggered manually.
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'tools/make-og.js'
+      - '.github/workflows/build-og.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Generate OG images and share pages
+        run: node tools/make-og.js
+      - name: Commit generated files
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/og-*.png share/score-*.html
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "ci: regenerate OG images and share pages"
+            git push
+          fi
