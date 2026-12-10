@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>THE GLITCH MASK — spot the deepfake</title>
+<meta name="description" content="A safe, simulated video-call game that teaches parents and grandparents to spot AI deepfake video-call scams. Built for poidh bounty #1586.">
+<meta name="theme-color" content="#041022">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23041022'/%3E%3Crect x='12' y='12' width='8' height='8' fill='none' stroke='%2300F0C8' stroke-width='2'/%3E%3C/svg%3E">
+
+<!-- Open Graph (defaults; share pages override these per score) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="THE GLITCH MASK — can you spot the deepfake?">
+<meta property="og:description" content="Spot the glitches. Save the (simulated) victim. A safe game that teaches you to catch deepfake video-call scams. Built for poidh bounty #1586.">
+<meta property="og:image" content="/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  THE GLITCH MASK — spot the deepfake before it fools you.
+  A 3-level mobile-first browser game about deepfake video-call scams.
+  No build step, no frameworks, no external files: everything runs locally.
+  MIT licensed. Built for the poidh bounty #1586:
+  https://poidh.xyz/base/bounty/1586
+-->
+
+<div id="app"></div>
+
+<footer id="credits">
+  <span data-i18n="footer.simulated">SIMULATION ONLY — no real people, no real money.</span>
+  <a href="https://poidh.xyz/base/bounty/1586" target="_blank" rel="noopener">poidh bounty #1586</a>
+</footer>
+
+<!-- App shell: themes, settings, and progressively-hinting "you got scammed" cards.
+     Everything is data-driven from the 3 module scripts. -->
+<script src="js/i18n.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
