@@ -22,8 +22,6 @@ html.reduce-effects #talk-layer img{animation:jaw .24s ease-in-out infinite alte
 html.reduce-effects #portrait{animation:talkHead 1.05s ease-in-out infinite!important}
 html.reduce-effects.caller-speaking #talk-layer{opacity:1}
 
-/* real avatar video for a caller: the footage already has lip motion, so the
-   photo overlays and the simulated head sway are switched off */
-video#portrait{object-fit:cover;background:#08111d}
-html.caller-speaking video#portrait{animation:alive 9s ease-in-out infinite}
-html.reduce-effects video#portrait{animation:none!important}
+#mouth-canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}html.caller-speaking #mouth-canvas{animation:talkHead 1.05s ease-in-out infinite}html.reduce-effects.caller-speaking #mouth-canvas{animation:talkHead 1.05s ease-in-out infinite!important}
+
+#caller-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .15s}#caller-video.on{opacity:1}
