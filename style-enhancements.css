@@ -21,3 +21,9 @@ html.reduce-effects.caller-speaking #mouth-motion{animation:mouth .2s ease-in-ou
 html.reduce-effects #talk-layer img{animation:jaw .24s ease-in-out infinite alternate!important}
 html.reduce-effects #portrait{animation:talkHead 1.05s ease-in-out infinite!important}
 html.reduce-effects.caller-speaking #talk-layer{opacity:1}
+
+/* real avatar video for a caller: the footage already has lip motion, so the
+   photo overlays and the simulated head sway are switched off */
+video#portrait{object-fit:cover;background:#08111d}
+html.caller-speaking video#portrait{animation:alive 9s ease-in-out infinite}
+html.reduce-effects video#portrait{animation:none!important}

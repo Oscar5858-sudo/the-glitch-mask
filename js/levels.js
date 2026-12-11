@@ -5,7 +5,7 @@
    synthetic voice matches the person on screen as closely as the device allows.
    mouth: centre of the mouth, used to place the speaking/lip-lag overlay. */
 const LEVELS=[
- {id:1,file:'assets/level1.jpg',who:{en:'MR. DIRECTOR'},label:{en:'Video call from work'},emoji:'👔',voice:{gender:'m',pitch:.86,rate:1.05},mouth:{x:49,y:41},scenario:{en:[]},isReal:false,hotspots:[
+ {id:1,file:'assets/level1.jpg',video:'assets/avatar1.mp4',who:{en:'MR. DIRECTOR'},label:{en:'Video call from work'},emoji:'👔',voice:{gender:'m',pitch:.86,rate:1.05},mouth:{x:49,y:41},scenario:{en:[]},isReal:false,hotspots:[
   {x:49,y:30.5,r:13,glitch:'flicker',lesson:{en:''}},{x:49,y:41,r:8,glitch:'tear',lesson:{en:''}},{x:73,y:33,r:7,glitch:'fringe',lesson:{en:''}},{x:48,y:54,r:9,glitch:'fringe',lesson:{en:''}},{x:49,y:17,r:9,glitch:'smear',lesson:{en:''}}
  ]},
  {id:2,file:'assets/level2.jpg',who:{en:'HELEN (COLLEAGUE)'},label:{en:'Video call from work'},emoji:'💼',voice:{gender:'f',pitch:1,rate:.97},mouth:{x:49,y:44},scenario:{en:[]},isReal:true,hotspots:[

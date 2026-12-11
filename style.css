@@ -1,4 +1,4 @@
-@import url('style-enhancements.css?v=13');
+@import url('style-enhancements.css?v=14');
 /* THE GLITCH MASK — mobile-first HUD */
 :root{--navy:#041022;--navy2:#071d3d;--navy3:#0a2a56;--line:#16385f;--teal:#00f0c8;--magenta:#ff2e88;--amber:#ffb020;--red:#ff5566;--ink:#e8f6ff;--dim:#7fa8c9;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;--ui:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}html{height:100%}body{min-height:100dvh;background:radial-gradient(900px 700px at 80% -20%,rgba(0,240,200,.07),transparent 60%),radial-gradient(800px 600px at 0 110%,rgba(255,46,136,.07),transparent 60%),var(--navy);color:var(--ink);font-family:var(--mono);display:flex;flex-direction:column;align-items:center;overscroll-behavior:none}a{color:var(--teal)}
