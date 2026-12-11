@@ -243,5 +243,18 @@
     "Penalty: -15 points. Paranoia has a cost too.",
     "Accusing people damages trust — scammers love that.",
     "Rule of thumb: verify through another channel, do not accuse."
-  ]
+  ],
+  "hud.checks": "CHECKS",
+  "toast.clean": "Looks clean",
+  "voice.transcript": "TRANSCRIPT",
+  "lvl2.hs0": "Both eyes and the glasses frame line up cleanly — one sharp line, no doubling.",
+  "lvl2.hs1": "The eyes match and the pupils stay round. No smear, no flicker under the lens.",
+  "lvl2.hs2": "Her lips move with the words and the teeth stay solid. The mouth is clean.",
+  "lvl2.hs3": "The earring and the hair edge are single and sharp. No fringe shimmer there.",
+  "lvl2.hs4": "Neck and collar shade smoothly into the blazer — the jawline is not pasted on.",
+  "lvl5.hs0": "The near eye is clean: round pupil, sharp lid, no tearing at the corner.",
+  "lvl5.hs1": "The far eye matches the near one. Both stay steady — nothing drifts.",
+  "lvl5.hs2": "His mouth moves with the sound: lips open and close, teeth stay solid.",
+  "lvl5.hs3": "Hair edge and ear are sharp and single. No strands melting into skin.",
+  "lvl5.hs4": "Neck and T-shirt shade naturally. No pasted jaw or doubled collar line."
 }
