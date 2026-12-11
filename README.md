@@ -49,7 +49,7 @@ The source keeps one structured language pack at `js/i18n/en.json`. Additional l
 
 Speech begins only after the player taps **Answer**. The game prefers a natural English voice, first checking enhanced/natural voices and then `en-US` or `en-GB`. If no English voice is installed, subtitles remain visible and the game displays a notice.
 
-Each caller has a voice profile matched to the person on screen: the game looks for a male or female system voice by name, then applies that caller's pitch and rate, so the young man sounds young, the older woman sounds older, and the middle-aged callers sit in between. The Web Speech API exposes no true age or gender switch, so this is a best-effort match rather than a guarantee on every device. Fake calls add a slight synthetic pitch/rate shift and intentional lip lag; the genuine callers are calmer and synchronised.
+Callers are not still photographs: every portrait breathes and sways very slightly, and the mouth moves while the caller speaks, so the call feels live. On fake calls the lips lag behind the voice, which is one of the clues. Each caller also has a voice profile matched to the person on screen: the game looks for a male or female system voice by name, then applies that caller's pitch and rate, so the young man sounds young, the older woman sounds older, and the middle-aged callers sit in between. The Web Speech API exposes no true age or gender switch, so this is a best-effort match rather than a guarantee on every device. When a device offers only one voice, the game shifts pitch strongly so male and female callers still sound clearly different. Fake calls add a slight synthetic pitch/rate shift and intentional lip lag; the genuine callers are calmer and synchronised.
 
 ## Files
 
